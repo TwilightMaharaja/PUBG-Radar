@@ -16,7 +16,7 @@
 
 </div>
 
-## 📖 Overview
+## 📖 Overview.
 
 A lightweight, fully external PUBG radar. Reads game memory from a separate process and renders a 2D minimap overlay — no injection, no kernel driver, no aimbot. Minimal footprint, built for long sessions and a low detection surface.
 
