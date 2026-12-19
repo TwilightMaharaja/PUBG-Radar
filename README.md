@@ -28,7 +28,7 @@ A lightweight, fully external PUBG radar. Reads game memory from a separate proc
 
 ---
 
-## ✨ Features
+## ✨ Features /
 
 ### 📡 Radar
 | Feature | Description |
